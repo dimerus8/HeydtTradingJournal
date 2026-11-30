@@ -9471,21 +9471,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_ANT_1796074285387",
-          "symbol": "ANT",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796067161000,
-          "exitTime": 1796069727000,
-          "realizedPnl": -397.5399999999971,
-          "totalEntryQty": 1675,
-          "totalExitQty": 1675,
-          "avgEntry": 102.0479104477612,
-          "avgExit": 102.28524776119401,
-          "status": "closed"
-        },
-        {
           "id": "t_AMZNK3026260.000_1796074285389",
           "symbol": "AMZNK3026260.000",
           "direction": "LONG",
@@ -11487,5 +11472,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-11-30T21:32:11.462Z"
+  "updated": "2026-11-30T21:32:14.549Z"
 }
