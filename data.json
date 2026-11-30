@@ -9437,7 +9437,7 @@
           "symbol": "ELISA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796055841000,
           "exitTime": 1796056185000,
           "realizedPnl": 433.0500000000084,
@@ -9445,7 +9445,11 @@
           "totalExitQty": 5000,
           "avgEntry": 32.44661000000001,
           "avgExit": 32.35999999999999,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "MSCI Sell",
+          "notes": "",
+          "entryDateStr": "11/30/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ANT_1796074285386",
@@ -11469,7 +11473,11 @@
     "t_NVDA_1796074285384": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_ELISA_1796074285385": {
+      "tradeType": "MSCI Sell",
+      "notes": ""
     }
   },
-  "updated": "2026-11-30T21:31:51.037Z"
+  "updated": "2026-11-30T21:31:57.532Z"
 }
