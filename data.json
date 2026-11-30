@@ -9456,15 +9456,19 @@
           "symbol": "ANT",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796066768000,
           "exitTime": 1796071933000,
-          "realizedPnl": 39736.72000000002,
+          "realizedPnl": 40727,
           "totalEntryQty": 25000,
-          "totalExitQty": 15000,
+          "totalExitQty": 25000,
           "avgEntry": 105.18880519999992,
           "avgExit": 106.78676666666668,
-          "status": "open"
+          "status": "closed",
+          "tradeType": "MSCI Buy",
+          "notes": "",
+          "entryDateStr": "11/30/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ANT_1796074285387",
@@ -11477,7 +11481,11 @@
     "t_ELISA_1796074285385": {
       "tradeType": "MSCI Sell",
       "notes": ""
+    },
+    "t_ANT_1796074285386": {
+      "tradeType": "MSCI Buy",
+      "notes": ""
     }
   },
-  "updated": "2026-11-30T21:31:57.532Z"
+  "updated": "2026-11-30T21:32:11.462Z"
 }
