@@ -9418,7 +9418,7 @@
           "symbol": "NVDA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796048934000,
           "exitTime": 1796049013000,
           "realizedPnl": -2557.3799999999114,
@@ -9426,7 +9426,11 @@
           "totalExitQty": 7500,
           "avgEntry": 147.38652933333333,
           "avgExit": 147.72751333333335,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "11/30/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ELISA_1796074285385",
@@ -11461,7 +11465,11 @@
     "t_ANT_1795803672439": {
       "tradeType": "Imbal AM",
       "notes": ""
+    },
+    "t_NVDA_1796074285384": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-11-30T21:31:25.387Z"
+  "updated": "2026-11-30T21:31:51.037Z"
 }
