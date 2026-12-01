@@ -9547,7 +9547,7 @@
           "symbol": "NVDA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796134897000,
           "exitTime": 1796135428000,
           "realizedPnl": -3979.26999999998,
@@ -9555,7 +9555,11 @@
           "totalExitQty": 10000,
           "avgEntry": 157.33082999999993,
           "avgExit": 157.72875699999997,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "",
+          "entryDateStr": "12/1/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/1/26"
@@ -11453,7 +11457,11 @@
     "t_BIP_1796074285394": {
       "tradeType": "MSCI Buy",
       "notes": "bought US line, sold CAD line"
+    },
+    "t_NVDA_1796160106107": {
+      "tradeType": "Off Open Green",
+      "notes": ""
     }
   },
-  "updated": "2026-12-01T21:22:00.463Z"
+  "updated": "2026-12-01T21:22:05.462Z"
 }
