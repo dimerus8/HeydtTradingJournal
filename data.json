@@ -9510,10 +9510,10 @@
           "exitTime": null,
           "realizedPnl": 48154,
           "totalEntryQty": 5000,
-          "totalExitQty": 0,
+          "totalExitQty": 5000,
           "avgEntry": 48.6,
-          "avgExit": 0,
-          "status": "open",
+          "avgExit": 1,
+          "status": "closed",
           "tradeType": "MSCI Buy",
           "notes": "bought US line, sold CAD line",
           "entryDateStr": "11/30/26",
@@ -11420,5 +11420,5 @@
       "notes": "bought US line, sold CAD line"
     }
   },
-  "updated": "2026-12-01T15:02:54.632Z"
+  "updated": "2026-12-01T15:03:10.640Z"
 }
