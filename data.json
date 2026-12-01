@@ -9526,7 +9526,84 @@
       "trades": []
     },
     "2026-12-01": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_CBRS_1796160106104",
+          "symbol": "CBRS",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796134080000,
+          "exitTime": 1796135416000,
+          "realizedPnl": -1189.1050000000073,
+          "totalEntryQty": 2500,
+          "totalExitQty": 2500,
+          "avgEntry": 116.77821999999999,
+          "avgExit": 117.25386200000004,
+          "status": "closed"
+        },
+        {
+          "id": "t_NVDA_1796160106107",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796134897000,
+          "exitTime": 1796135428000,
+          "realizedPnl": -3979.26999999998,
+          "totalEntryQty": 10000,
+          "totalExitQty": 10000,
+          "avgEntry": 157.33082999999993,
+          "avgExit": 157.72875699999997,
+          "status": "closed"
+        },
+        {
+          "id": "t_CBRS_1796160106105",
+          "symbol": "CBRS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796135429000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 1000,
+          "totalExitQty": 0,
+          "avgEntry": 113.835,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_CBRS_1796160106106",
+          "symbol": "CBRS",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796135440000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 1000,
+          "totalExitQty": 0,
+          "avgEntry": 112.67660000000001,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_BIP.T_1796160106108",
+          "symbol": "BIP.T",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796159872000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 20000,
+          "totalExitQty": 0,
+          "avgEntry": 70.27,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/1/26"
     }
   },
   "annotations": {
@@ -11423,5 +11500,5 @@
       "notes": "bought US line, sold CAD line"
     }
   },
-  "updated": "2026-12-01T16:30:15.778Z"
+  "updated": "2026-12-01T21:21:46.107Z"
 }
