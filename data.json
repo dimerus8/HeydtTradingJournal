@@ -9531,21 +9531,6 @@
           "status": "closed"
         },
         {
-          "id": "t_BIP.T_1796074285392",
-          "symbol": "BIP.T",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796073671000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 20000,
-          "totalExitQty": 0,
-          "avgEntry": 70.27,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_BIP_1796074285394",
           "symbol": "BIP",
           "direction": "LONG",
@@ -11457,5 +11442,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-01T14:55:14.365Z"
+  "updated": "2026-12-01T15:01:05.503Z"
 }
