@@ -9505,15 +9505,19 @@
           "symbol": "BIP",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796073955000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": 48154,
           "totalEntryQty": 5000,
           "totalExitQty": 0,
           "avgEntry": 48.6,
           "avgExit": 0,
-          "status": "open"
+          "status": "open",
+          "tradeType": "MSCI Buy",
+          "notes": "bought US line, sold CAD line",
+          "entryDateStr": "11/30/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "11/30/26"
@@ -11410,7 +11414,11 @@
     "t_ANT_1796074285386": {
       "tradeType": "MSCI Buy",
       "notes": ""
+    },
+    "t_BIP_1796074285394": {
+      "tradeType": "MSCI Buy",
+      "notes": "bought US line, sold CAD line"
     }
   },
-  "updated": "2026-12-01T15:01:10.728Z"
+  "updated": "2026-12-01T15:02:54.632Z"
 }
