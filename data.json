@@ -9501,21 +9501,6 @@
           "status": "open"
         },
         {
-          "id": "t_ANT_1796074285388",
-          "symbol": "ANT",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796072072000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 10000,
-          "totalExitQty": 0,
-          "avgEntry": 106.92568999999999,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_BIP.T_1796074285391",
           "symbol": "BIP.T",
           "direction": "SHORT",
@@ -11472,5 +11457,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-11-30T21:33:01.932Z"
+  "updated": "2026-12-01T14:55:14.365Z"
 }
