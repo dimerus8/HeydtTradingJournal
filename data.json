@@ -9556,21 +9556,6 @@
           "avgEntry": 157.33082999999993,
           "avgExit": 157.72875699999997,
           "status": "closed"
-        },
-        {
-          "id": "t_BIP.T_1796160106108",
-          "symbol": "BIP.T",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796159872000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 20000,
-          "totalExitQty": 0,
-          "avgEntry": 70.27,
-          "avgExit": 0,
-          "status": "open"
         }
       ],
       "dateStr": "12/1/26"
@@ -11470,5 +11455,5 @@
       "notes": "bought US line, sold CAD line"
     }
   },
-  "updated": "2026-12-01T21:21:58.023Z"
+  "updated": "2026-12-01T21:22:00.463Z"
 }
