@@ -9558,21 +9558,6 @@
           "status": "closed"
         },
         {
-          "id": "t_CBRS_1796160106106",
-          "symbol": "CBRS",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796135440000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 1000,
-          "totalExitQty": 0,
-          "avgEntry": 112.67660000000001,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_BIP.T_1796160106108",
           "symbol": "BIP.T",
           "direction": "LONG",
@@ -11485,5 +11470,5 @@
       "notes": "bought US line, sold CAD line"
     }
   },
-  "updated": "2026-12-01T21:21:55.624Z"
+  "updated": "2026-12-01T21:21:58.023Z"
 }
