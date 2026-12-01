@@ -9532,15 +9532,19 @@
           "symbol": "CBRS",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796134080000,
           "exitTime": 1796135416000,
-          "realizedPnl": -1189.1050000000073,
+          "realizedPnl": -2348,
           "totalEntryQty": 2500,
           "totalExitQty": 2500,
           "avgEntry": 116.77821999999999,
           "avgExit": 117.25386200000004,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "weird imbals, small for sale",
+          "entryDateStr": "12/1/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDA_1796160106107",
@@ -11461,7 +11465,11 @@
     "t_NVDA_1796160106107": {
       "tradeType": "Off Open Green",
       "notes": ""
+    },
+    "t_CBRS_1796160106104": {
+      "tradeType": "Off Open Green",
+      "notes": "weird imbals, small for sale"
     }
   },
-  "updated": "2026-12-01T21:22:05.462Z"
+  "updated": "2026-12-01T21:22:26.943Z"
 }
