@@ -9590,7 +9590,7 @@
           "symbol": "MDB",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796221646000,
           "exitTime": 1796221800000,
           "realizedPnl": 74.21999999997973,
@@ -9598,7 +9598,11 @@
           "totalExitQty": 1000,
           "avgEntry": 295.48422000000005,
           "avgExit": 295.4100000000002,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/2/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NQZ6_1796246490904",
@@ -11519,7 +11523,11 @@
     "t_CBRS_1796160106104": {
       "tradeType": "Off Open Green",
       "notes": "weird imbals, small for sale"
+    },
+    "t_MDB_1796246490905": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-02T21:21:43.800Z"
+  "updated": "2026-12-02T21:21:49.463Z"
 }
