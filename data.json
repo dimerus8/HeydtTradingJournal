@@ -9618,10 +9618,10 @@
           "exitTime": null,
           "realizedPnl": -8975,
           "totalEntryQty": 15,
-          "totalExitQty": 0,
+          "totalExitQty": 15,
           "avgEntry": 27422.066666666666,
-          "avgExit": 0,
-          "status": "open",
+          "avgExit": 1,
+          "status": "closed",
           "tradeType": "Imbal AM",
           "notes": "",
           "entryDateStr": "12/2/26",
@@ -11545,5 +11545,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-02T21:22:07.031Z"
+  "updated": "2026-12-02T21:22:12.199Z"
 }
