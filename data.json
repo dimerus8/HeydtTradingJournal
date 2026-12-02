@@ -9613,15 +9613,19 @@
           "symbol": "NQZ6",
           "direction": "LONG",
           "isFutures": true,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796221812000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": -8975,
           "totalEntryQty": 15,
           "totalExitQty": 0,
           "avgEntry": 27422.066666666666,
           "avgExit": 0,
-          "status": "open"
+          "status": "open",
+          "tradeType": "Imbal AM",
+          "notes": "",
+          "entryDateStr": "12/2/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/2/26"
@@ -11535,7 +11539,11 @@
     "t_ANT_1796246490903": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_NQZ6_1796246490904": {
+      "tradeType": "Imbal AM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-02T21:21:54.583Z"
+  "updated": "2026-12-02T21:22:07.031Z"
 }
