@@ -9616,21 +9616,6 @@
           "status": "open"
         },
         {
-          "id": "t_CVE.T_1796246490906",
-          "symbol": "CVE.T",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796245200000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 6000,
-          "totalExitQty": 0,
-          "avgEntry": 40.82,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_ATH.T_1796246490907",
           "symbol": "ATH.T",
           "direction": "LONG",
@@ -11566,5 +11551,5 @@
       "notes": "weird imbals, small for sale"
     }
   },
-  "updated": "2026-12-02T21:21:30.905Z"
+  "updated": "2026-12-02T21:21:39.552Z"
 }
