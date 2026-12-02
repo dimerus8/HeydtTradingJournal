@@ -9614,36 +9614,6 @@
           "avgEntry": 27422.066666666666,
           "avgExit": 0,
           "status": "open"
-        },
-        {
-          "id": "t_ATH.T_1796246490907",
-          "symbol": "ATH.T",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796245200000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 100000,
-          "totalExitQty": 0,
-          "avgEntry": 11.63,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
-          "id": "t_BIP.T_1796246490908",
-          "symbol": "BIP.T",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796245372000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 5000,
-          "totalExitQty": 0,
-          "avgEntry": 65.08,
-          "avgExit": 0,
-          "status": "open"
         }
       ],
       "dateStr": "12/2/26"
@@ -11551,5 +11521,5 @@
       "notes": "weird imbals, small for sale"
     }
   },
-  "updated": "2026-12-02T21:21:39.552Z"
+  "updated": "2026-12-02T21:21:43.800Z"
 }
