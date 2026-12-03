@@ -9631,23 +9631,7 @@
       "dateStr": "12/2/26"
     },
     "2026-12-03": {
-      "trades": [
-        {
-          "id": "t_BIP_1796332242498",
-          "symbol": "BIP",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796317950000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 64511,
-          "totalExitQty": 0,
-          "avgEntry": 46.27043612717214,
-          "avgExit": 0,
-          "status": "open"
-        }
-      ],
+      "trades": [],
       "dateStr": "12/3/26"
     }
   },
@@ -11565,5 +11549,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:00.905Z"
+  "updated": "2026-12-03T21:11:03.353Z"
 }
