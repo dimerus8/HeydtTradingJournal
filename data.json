@@ -9656,15 +9656,19 @@
           "symbol": "NQZ6",
           "direction": "LONG",
           "isFutures": true,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796307437000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": 4570,
           "totalEntryQty": 5,
-          "totalExitQty": 0,
+          "totalExitQty": 5,
           "avgEntry": 27272.55,
-          "avgExit": 0,
-          "status": "open"
+          "avgExit": 1,
+          "status": "closed",
+          "tradeType": "Other",
+          "notes": "",
+          "entryDateStr": "12/3/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/3/26"
@@ -11586,7 +11590,11 @@
     "t_IONQ_1796332269240": {
       "tradeType": "Off Open Green",
       "notes": ""
+    },
+    "t_NQZ6_1796332269241": {
+      "tradeType": "Other",
+      "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:22.848Z"
+  "updated": "2026-12-03T21:11:51.433Z"
 }
