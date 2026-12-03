@@ -9631,7 +9631,39 @@
       "dateStr": "12/2/26"
     },
     "2026-12-03": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_BIP.T_1796332242497",
+          "symbol": "BIP.T",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796317950000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 65000,
+          "totalExitQty": 0,
+          "avgEntry": 66.07911921846157,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_BIP_1796332242498",
+          "symbol": "BIP",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796317950000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 64511,
+          "totalExitQty": 0,
+          "avgEntry": 46.27043612717214,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/3/26"
     }
   },
   "annotations": {
@@ -11548,5 +11580,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-02T21:22:36.846Z"
+  "updated": "2026-12-03T21:10:42.501Z"
 }
