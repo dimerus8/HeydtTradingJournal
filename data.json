@@ -9639,7 +9639,7 @@
           "totalEntryQty": 0,
           "totalExitQty": 0,
           "avgEntry": 0,
-          "avgExit": 0,
+          "avgExit": 1,
           "status": "open",
           "tradeType": "Deal Close",
           "notes": "",
@@ -11619,5 +11619,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:13:13.129Z"
+  "updated": "2026-12-03T21:13:18.769Z"
 }
