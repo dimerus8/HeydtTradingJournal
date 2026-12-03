@@ -9665,21 +9665,6 @@
           "avgEntry": 27272.55,
           "avgExit": 0,
           "status": "open"
-        },
-        {
-          "id": "t_BIP_1796332269243",
-          "symbol": "BIP",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796316609000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 22776,
-          "totalExitQty": 0,
-          "avgEntry": 46.42226729891114,
-          "avgExit": 0,
-          "status": "open"
         }
       ],
       "dateStr": "12/3/26"
@@ -11603,5 +11588,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:20.759Z"
+  "updated": "2026-12-03T21:11:22.848Z"
 }
