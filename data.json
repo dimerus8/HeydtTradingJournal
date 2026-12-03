@@ -9667,21 +9667,6 @@
           "status": "open"
         },
         {
-          "id": "t_CVE.T_1796332269242",
-          "symbol": "CVE.T",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796315147000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 6000,
-          "totalExitQty": 0,
-          "avgEntry": 40.90983333333333,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_BIP.T_1796332269244",
           "symbol": "BIP.T",
           "direction": "LONG",
@@ -11633,5 +11618,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:14.703Z"
+  "updated": "2026-12-03T21:11:18.775Z"
 }
