@@ -9637,7 +9637,7 @@
           "symbol": "IONQ",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796305440000,
           "exitTime": 1796308382000,
           "realizedPnl": -7317.5650000000005,
@@ -9645,7 +9645,11 @@
           "totalExitQty": 20000,
           "avgEntry": 31.186255,
           "avgExit": 31.55213324999999,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "",
+          "entryDateStr": "12/3/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NQZ6_1796332269241",
@@ -11623,7 +11627,11 @@
     "t_NQZ6_1796246490904": {
       "tradeType": "Imbal AM",
       "notes": ""
+    },
+    "t_IONQ_1796332269240": {
+      "tradeType": "Off Open Green",
+      "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:09.243Z"
+  "updated": "2026-12-03T21:11:14.703Z"
 }
