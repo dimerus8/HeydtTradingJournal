@@ -9631,7 +9631,83 @@
       "dateStr": "12/2/26"
     },
     "2026-12-03": {
-      "trades": [],
+      "trades": [
+        {
+          "id": "t_IONQ_1796332269240",
+          "symbol": "IONQ",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796305440000,
+          "exitTime": 1796308382000,
+          "realizedPnl": -7317.5650000000005,
+          "totalEntryQty": 20000,
+          "totalExitQty": 20000,
+          "avgEntry": 31.186255,
+          "avgExit": 31.55213324999999,
+          "status": "closed"
+        },
+        {
+          "id": "t_NQZ6_1796332269241",
+          "symbol": "NQZ6",
+          "direction": "LONG",
+          "isFutures": true,
+          "isManual": false,
+          "entryTime": 1796307437000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5,
+          "totalExitQty": 0,
+          "avgEntry": 27272.55,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_CVE.T_1796332269242",
+          "symbol": "CVE.T",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796315147000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 6000,
+          "totalExitQty": 0,
+          "avgEntry": 40.90983333333333,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_BIP.T_1796332269244",
+          "symbol": "BIP.T",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796316452000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 24900,
+          "totalExitQty": 0,
+          "avgEntry": 66.23178032128513,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_BIP_1796332269243",
+          "symbol": "BIP",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796316609000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 22776,
+          "totalExitQty": 0,
+          "avgEntry": 46.42226729891114,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
       "dateStr": "12/3/26"
     }
   },
@@ -11549,5 +11625,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:06.263Z"
+  "updated": "2026-12-03T21:11:09.243Z"
 }
