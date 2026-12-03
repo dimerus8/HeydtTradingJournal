@@ -9636,11 +9636,11 @@
           "entryTime": null,
           "exitTime": null,
           "realizedPnl": 5639,
-          "totalEntryQty": 0,
-          "totalExitQty": 0,
+          "totalEntryQty": 1,
+          "totalExitQty": 1,
           "avgEntry": 0,
           "avgExit": 1,
-          "status": "open",
+          "status": "closed",
           "tradeType": "Deal Close",
           "notes": "",
           "entryDateStr": "12/2/26",
@@ -11619,5 +11619,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-03T21:13:18.769Z"
+  "updated": "2026-12-03T21:13:29.185Z"
 }
