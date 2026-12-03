@@ -9626,6 +9626,25 @@
           "notes": "",
           "entryDateStr": "12/2/26",
           "exitDateStr": ""
+        },
+        {
+          "id": "man_ATH_1796332393126",
+          "symbol": "ATH",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": null,
+          "exitTime": null,
+          "realizedPnl": 5639,
+          "totalEntryQty": 0,
+          "totalExitQty": 0,
+          "avgEntry": 0,
+          "avgExit": 0,
+          "status": "open",
+          "tradeType": "Deal Close",
+          "notes": "",
+          "entryDateStr": "12/2/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/2/26"
@@ -11594,7 +11613,11 @@
     "t_NQZ6_1796332269241": {
       "tradeType": "Other",
       "notes": ""
+    },
+    "man_ATH_1796332393126": {
+      "tradeType": "Deal Close",
+      "notes": ""
     }
   },
-  "updated": "2026-12-03T21:11:51.433Z"
+  "updated": "2026-12-03T21:13:13.129Z"
 }
