@@ -9756,7 +9756,7 @@
           "symbol": "MU",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796394443000,
           "exitTime": 1796394655000,
           "realizedPnl": -981.2999999999888,
@@ -9764,7 +9764,11 @@
           "totalExitQty": 1700,
           "avgEntry": 720.076005882353,
           "avgExit": 720.6532411764707,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/4/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NQZ6_1796418609866",
@@ -11721,7 +11725,11 @@
     "t_SNDK_1796418609861": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_MU_1796418609864": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:37.738Z"
+  "updated": "2026-12-04T21:10:41.683Z"
 }
