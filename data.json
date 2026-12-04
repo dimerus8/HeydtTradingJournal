@@ -9693,7 +9693,129 @@
       "dateStr": "12/3/26"
     },
     "2026-12-04": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_NVDA_1796418609859",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796393294000,
+          "exitTime": 1796394631000,
+          "realizedPnl": 5929.489999999995,
+          "totalEntryQty": 10000,
+          "totalExitQty": 10000,
+          "avgEntry": 140.220578,
+          "avgExit": 139.62762899999998,
+          "status": "closed"
+        },
+        {
+          "id": "t_NTSK_1796418609860",
+          "symbol": "NTSK",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394333000,
+          "exitTime": 1796394601000,
+          "realizedPnl": -1023.160000000003,
+          "totalEntryQty": 5350,
+          "totalExitQty": 5350,
+          "avgEntry": 36.01875514018692,
+          "avgExit": 36.21,
+          "status": "closed"
+        },
+        {
+          "id": "t_SNDK_1796418609861",
+          "symbol": "SNDK",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394440000,
+          "exitTime": 1796394616000,
+          "realizedPnl": -5150.964999999997,
+          "totalEntryQty": 5000,
+          "totalExitQty": 5000,
+          "avgEntry": 96.255338,
+          "avgExit": 97.28553099999995,
+          "status": "closed"
+        },
+        {
+          "id": "t_MU_1796418609864",
+          "symbol": "MU",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394443000,
+          "exitTime": 1796394655000,
+          "realizedPnl": -981.2999999999888,
+          "totalEntryQty": 1700,
+          "totalExitQty": 1700,
+          "avgEntry": 720.076005882353,
+          "avgExit": 720.6532411764707,
+          "status": "closed"
+        },
+        {
+          "id": "t_SNDK_1796418609862",
+          "symbol": "SNDK",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394625000,
+          "exitTime": 1796394642000,
+          "realizedPnl": 50.24999999999977,
+          "totalEntryQty": 2500,
+          "totalExitQty": 200,
+          "avgEntry": 97.09500000000001,
+          "avgExit": 97.34625,
+          "status": "open"
+        },
+        {
+          "id": "t_SNDK_1796418609863",
+          "symbol": "SNDK",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394642000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 2300,
+          "totalExitQty": 0,
+          "avgEntry": 97.33782608695653,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_MU_1796418609865",
+          "symbol": "MU",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796394655000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 300,
+          "totalExitQty": 0,
+          "avgEntry": 719.4655666666667,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_NQZ6_1796418609866",
+          "symbol": "NQZ6",
+          "direction": "LONG",
+          "isFutures": true,
+          "isManual": false,
+          "entryTime": 1796417304000,
+          "exitTime": 1796417463000,
+          "realizedPnl": 286.25,
+          "totalEntryQty": 15,
+          "totalExitQty": 15,
+          "avgEntry": 26934.166666666668,
+          "avgExit": 26953.25,
+          "status": "closed"
+        }
+      ],
+      "dateStr": "12/4/26"
     }
   },
   "annotations": {
@@ -11622,5 +11744,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:09:54.155Z"
+  "updated": "2026-12-04T21:10:09.864Z"
 }
