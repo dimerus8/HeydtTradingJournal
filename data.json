@@ -9727,7 +9727,7 @@
           "avgEntry": 36.01875514018692,
           "avgExit": 36.21,
           "status": "closed",
-          "tradeType": "Off Open Red",
+          "tradeType": "Imbal AM",
           "notes": "",
           "entryDateStr": "12/4/26",
           "exitDateStr": ""
@@ -11719,7 +11719,7 @@
       "notes": ""
     },
     "t_NTSK_1796418609860": {
-      "tradeType": "Off Open Red",
+      "tradeType": "Imbal AM",
       "notes": ""
     },
     "t_SNDK_1796418609861": {
@@ -11731,5 +11731,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:41.683Z"
+  "updated": "2026-12-04T21:10:45.930Z"
 }
