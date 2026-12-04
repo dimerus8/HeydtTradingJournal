@@ -9718,7 +9718,7 @@
           "symbol": "NTSK",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796394333000,
           "exitTime": 1796394601000,
           "realizedPnl": -1023.160000000003,
@@ -9726,7 +9726,11 @@
           "totalExitQty": 5350,
           "avgEntry": 36.01875514018692,
           "avgExit": 36.21,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/4/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SNDK_1796418609861",
@@ -11705,7 +11709,11 @@
     "t_NVDA_1796418609859": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_NTSK_1796418609860": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:28.347Z"
+  "updated": "2026-12-04T21:10:32.492Z"
 }
