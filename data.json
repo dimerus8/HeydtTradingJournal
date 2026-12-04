@@ -9755,21 +9755,6 @@
           "status": "closed"
         },
         {
-          "id": "t_MU_1796418609865",
-          "symbol": "MU",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796394655000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 300,
-          "totalExitQty": 0,
-          "avgEntry": 719.4655666666667,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_NQZ6_1796418609866",
           "symbol": "NQZ6",
           "direction": "LONG",
@@ -11714,5 +11699,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:20.403Z"
+  "updated": "2026-12-04T21:10:24.219Z"
 }
