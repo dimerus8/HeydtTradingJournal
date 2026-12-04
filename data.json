@@ -9755,21 +9755,6 @@
           "status": "closed"
         },
         {
-          "id": "t_SNDK_1796418609863",
-          "symbol": "SNDK",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796394642000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 2300,
-          "totalExitQty": 0,
-          "avgEntry": 97.33782608695653,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_MU_1796418609865",
           "symbol": "MU",
           "direction": "LONG",
@@ -11729,5 +11714,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:17.715Z"
+  "updated": "2026-12-04T21:10:20.403Z"
 }
