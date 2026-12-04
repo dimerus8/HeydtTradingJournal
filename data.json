@@ -9755,21 +9755,6 @@
           "status": "closed"
         },
         {
-          "id": "t_SNDK_1796418609862",
-          "symbol": "SNDK",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796394625000,
-          "exitTime": 1796394642000,
-          "realizedPnl": 50.24999999999977,
-          "totalEntryQty": 2500,
-          "totalExitQty": 200,
-          "avgEntry": 97.09500000000001,
-          "avgExit": 97.34625,
-          "status": "open"
-        },
-        {
           "id": "t_SNDK_1796418609863",
           "symbol": "SNDK",
           "direction": "SHORT",
@@ -11744,5 +11729,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:09.864Z"
+  "updated": "2026-12-04T21:10:17.715Z"
 }
