@@ -9699,7 +9699,7 @@
           "symbol": "NVDA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796393294000,
           "exitTime": 1796394631000,
           "realizedPnl": 5929.489999999995,
@@ -9707,7 +9707,11 @@
           "totalExitQty": 10000,
           "avgEntry": 140.220578,
           "avgExit": 139.62762899999998,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/4/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NTSK_1796418609860",
@@ -11697,7 +11701,11 @@
     "man_ATH_1796332393126": {
       "tradeType": "Deal Close",
       "notes": ""
+    },
+    "t_NVDA_1796418609859": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-04T21:10:24.219Z"
+  "updated": "2026-12-04T21:10:28.347Z"
 }
