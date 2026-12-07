@@ -9522,9 +9522,6 @@
       ],
       "dateStr": "11/30/26"
     },
-    "2026-11-22": {
-      "trades": []
-    },
     "2026-12-01": {
       "trades": [
         {
@@ -9793,6 +9790,56 @@
       "dateStr": "12/4/26"
     },
     "2026-12-07": {
+      "trades": [
+        {
+          "id": "t_TSLA_1796677917625",
+          "symbol": "TSLA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796653372000,
+          "exitTime": 1796653806000,
+          "realizedPnl": 5898.999999999983,
+          "totalEntryQty": 2500,
+          "totalExitQty": 1000,
+          "avgEntry": 373.65813599999996,
+          "avgExit": 368.10099999999994,
+          "status": "open"
+        },
+        {
+          "id": "t_NVDA_1796677917626",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796653419000,
+          "exitTime": 1796653803000,
+          "realizedPnl": 29021.040000000026,
+          "totalEntryQty": 40000,
+          "totalExitQty": 27500,
+          "avgEntry": 130.44688874999997,
+          "avgExit": 129.5310527272728,
+          "status": "open"
+        },
+        {
+          "id": "t_SOXL_1796677917627",
+          "symbol": "SOXL",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796653434000,
+          "exitTime": 1796653813000,
+          "realizedPnl": 329.49999999999727,
+          "totalEntryQty": 10300,
+          "totalExitQty": 600,
+          "avgEntry": 34.0793,
+          "avgExit": 33.602500000000006,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/7/26"
+    },
+    "2026-11-22": {
       "trades": []
     }
   },
@@ -11742,5 +11789,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-04T21:11:30.060Z"
+  "updated": "2026-12-07T21:11:57.628Z"
 }
