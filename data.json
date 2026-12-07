@@ -9796,15 +9796,19 @@
           "symbol": "TSLA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796653372000,
           "exitTime": 1796653806000,
-          "realizedPnl": 5898.999999999983,
+          "realizedPnl": 24292,
           "totalEntryQty": 2500,
-          "totalExitQty": 1000,
+          "totalExitQty": 2500,
           "avgEntry": 373.65813599999996,
           "avgExit": 368.10099999999994,
-          "status": "open"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/7/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDA_1796677917626",
@@ -11787,7 +11791,11 @@
     "t_NQZ6_1796418609866": {
       "tradeType": "",
       "notes": ""
+    },
+    "t_TSLA_1796677917625": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-07T21:11:57.628Z"
+  "updated": "2026-12-07T21:12:08.463Z"
 }
