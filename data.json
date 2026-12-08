@@ -9899,7 +9899,7 @@
           "symbol": "SMDS",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796740726000,
           "exitTime": 1796741801000,
           "realizedPnl": -796.0900000000057,
@@ -9907,7 +9907,11 @@
           "totalExitQty": 10000,
           "avgEntry": 8.990244,
           "avgExit": 9.069853000000002,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "",
+          "notes": "",
+          "entryDateStr": "12/8/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/8/26"
@@ -11877,7 +11881,11 @@
     "t_SOXL_1796765154044": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_SMDS_1796765154047": {
+      "tradeType": "",
+      "notes": ""
     }
   },
-  "updated": "2026-12-08T21:29:03.194Z"
+  "updated": "2026-12-08T21:29:10.265Z"
 }
