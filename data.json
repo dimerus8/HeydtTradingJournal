@@ -9908,7 +9908,7 @@
           "avgEntry": 8.990244,
           "avgExit": 9.069853000000002,
           "status": "closed",
-          "tradeType": "",
+          "tradeType": "Other",
           "notes": "",
           "entryDateStr": "12/8/26",
           "exitDateStr": ""
@@ -11883,9 +11883,9 @@
       "notes": ""
     },
     "t_SMDS_1796765154047": {
-      "tradeType": "",
+      "tradeType": "Other",
       "notes": ""
     }
   },
-  "updated": "2026-12-08T21:29:10.265Z"
+  "updated": "2026-12-08T21:29:15.377Z"
 }
