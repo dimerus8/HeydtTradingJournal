@@ -9895,21 +9895,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_SOXL_1796765154045",
-          "symbol": "SOXL",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796740229000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 5000,
-          "totalExitQty": 0,
-          "avgEntry": 34.185342,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_SMDS_1796765154047",
           "symbol": "SMDS",
           "direction": "SHORT",
@@ -11909,5 +11894,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-08T21:27:28.241Z"
+  "updated": "2026-12-08T21:27:42.626Z"
 }
