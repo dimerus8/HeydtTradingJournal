@@ -9910,21 +9910,6 @@
           "status": "open"
         },
         {
-          "id": "t_SMDS_1796765154046",
-          "symbol": "SMDS",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796740431000,
-          "exitTime": 1796741138000,
-          "realizedPnl": 1962403.38,
-          "totalEntryQty": 15000,
-          "totalExitQty": 15000,
-          "avgEntry": 9.213108000000002,
-          "avgExit": 140.04,
-          "status": "closed"
-        },
-        {
           "id": "t_SMDS_1796765154047",
           "symbol": "SMDS",
           "direction": "SHORT",
@@ -11939,5 +11924,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-08T21:27:13.849Z"
+  "updated": "2026-12-08T21:27:18.201Z"
 }
