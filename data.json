@@ -9855,7 +9855,129 @@
       "trades": []
     },
     "2026-12-08": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_SNDK_1796765154042",
+          "symbol": "SNDK",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796739907000,
+          "exitTime": 1796740215000,
+          "realizedPnl": -6827.119999999994,
+          "totalEntryQty": 5705,
+          "totalExitQty": 5705,
+          "avgEntry": 90.56937423312884,
+          "avgExit": 91.76606485538996,
+          "status": "closed"
+        },
+        {
+          "id": "t_SOXL_1796765154044",
+          "symbol": "SOXL",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796740108000,
+          "exitTime": 1796740212000,
+          "realizedPnl": -130.8700000000024,
+          "totalEntryQty": 5000,
+          "totalExitQty": 5000,
+          "avgEntry": 34.398918,
+          "avgExit": 34.42509200000001,
+          "status": "closed"
+        },
+        {
+          "id": "t_SNDK_1796765154043",
+          "symbol": "SNDK",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796740215000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 4295,
+          "totalExitQty": 0,
+          "avgEntry": 92.04880093131548,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SOXL_1796765154045",
+          "symbol": "SOXL",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796740229000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5000,
+          "totalExitQty": 0,
+          "avgEntry": 34.185342,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SMDS_1796765154046",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796740431000,
+          "exitTime": 1796741138000,
+          "realizedPnl": 1962403.38,
+          "totalEntryQty": 15000,
+          "totalExitQty": 15000,
+          "avgEntry": 9.213108000000002,
+          "avgExit": 140.04,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1796765154047",
+          "symbol": "SMDS",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796740726000,
+          "exitTime": 1796741801000,
+          "realizedPnl": -796.0900000000057,
+          "totalEntryQty": 10000,
+          "totalExitQty": 10000,
+          "avgEntry": 8.990244,
+          "avgExit": 9.069853000000002,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1796765154048",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796742040000,
+          "exitTime": 1796742783000,
+          "realizedPnl": 1310106.9400000002,
+          "totalEntryQty": 10000,
+          "totalExitQty": 10000,
+          "avgEntry": 8.989306,
+          "avgExit": 140,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1796765154049",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796748627000,
+          "exitTime": 1796762967000,
+          "realizedPnl": 1663.920000000001,
+          "totalEntryQty": 65000,
+          "totalExitQty": 10000,
+          "avgEntry": 9.233969384615385,
+          "avgExit": 9.324999999999996,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/8/26"
     }
   },
   "annotations": {
@@ -11816,5 +11938,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-07T21:12:58.568Z"
+  "updated": "2026-12-08T21:25:54.045Z"
 }
