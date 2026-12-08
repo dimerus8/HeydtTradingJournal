@@ -9861,15 +9861,19 @@
           "symbol": "SNDK",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796739907000,
           "exitTime": 1796740215000,
-          "realizedPnl": -6827.119999999994,
+          "realizedPnl": -10683,
           "totalEntryQty": 5705,
           "totalExitQty": 5705,
           "avgEntry": 90.56937423312884,
           "avgExit": 91.76606485538996,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/8/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SOXL_1796765154044",
@@ -11921,7 +11925,11 @@
     "t_SOXL_1796677917627": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_SNDK_1796765154042": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-08T21:26:03.457Z"
+  "updated": "2026-12-08T21:27:01.657Z"
 }
