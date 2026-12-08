@@ -9880,15 +9880,19 @@
           "symbol": "SOXL",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796740108000,
           "exitTime": 1796740212000,
-          "realizedPnl": -130.8700000000024,
+          "realizedPnl": 1492,
           "totalEntryQty": 5000,
           "totalExitQty": 5000,
           "avgEntry": 34.398918,
           "avgExit": 34.42509200000001,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/8/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SOXL_1796765154045",
@@ -11929,7 +11933,11 @@
     "t_SNDK_1796765154042": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_SOXL_1796765154044": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-08T21:27:01.657Z"
+  "updated": "2026-12-08T21:27:13.849Z"
 }
