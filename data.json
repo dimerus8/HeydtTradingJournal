@@ -9887,21 +9887,6 @@
           "status": "closed"
         },
         {
-          "id": "t_SNDK_1796765154043",
-          "symbol": "SNDK",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796740215000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 4295,
-          "totalExitQty": 0,
-          "avgEntry": 92.04880093131548,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_SOXL_1796765154045",
           "symbol": "SOXL",
           "direction": "LONG",
@@ -11938,5 +11923,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-08T21:25:54.045Z"
+  "updated": "2026-12-08T21:26:03.457Z"
 }
