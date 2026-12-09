@@ -9976,7 +9976,7 @@
           "symbol": "SMDS",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796849362000,
           "exitTime": null,
           "realizedPnl": 0,
@@ -9984,7 +9984,11 @@
           "totalExitQty": 0,
           "avgEntry": 9.782700661727684,
           "avgExit": 0,
-          "status": "open"
+          "status": "open",
+          "tradeType": "Overnight",
+          "notes": "",
+          "entryDateStr": "12/9/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDAL0926132.000_1796850774719",
@@ -12011,7 +12015,11 @@
     "t_NVDA_1796850774716": {
       "tradeType": "Off Open Green",
       "notes": "imbal came, didnt follow through"
+    },
+    "t_SMDS_1796850774718": {
+      "tradeType": "Overnight",
+      "notes": ""
     }
   },
-  "updated": "2026-12-09T21:13:30.763Z"
+  "updated": "2026-12-09T21:14:42.700Z"
 }
