@@ -9923,7 +9923,7 @@
           "symbol": "MOD",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796826161000,
           "exitTime": 1796826754000,
           "realizedPnl": 60.12500000000634,
@@ -9931,7 +9931,11 @@
           "totalExitQty": 1000,
           "avgEntry": 253.004,
           "avgExit": 252.943875,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "deal confirmed",
+          "entryDateStr": "12/9/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDA_1796850774716",
@@ -11995,7 +11999,11 @@
     "t_SMDS_1796765154047": {
       "tradeType": "Other",
       "notes": ""
+    },
+    "t_MOD_1796850774715": {
+      "tradeType": "Off Open Green",
+      "notes": "deal confirmed"
     }
   },
-  "updated": "2026-12-09T21:12:54.719Z"
+  "updated": "2026-12-09T21:13:07.075Z"
 }
