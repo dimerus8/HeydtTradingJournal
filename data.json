@@ -9942,15 +9942,19 @@
           "symbol": "NVDA",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796826602000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": -2040,
           "totalEntryQty": 5000,
-          "totalExitQty": 0,
+          "totalExitQty": 5000,
           "avgEntry": 130.407976,
-          "avgExit": 0,
-          "status": "open"
+          "avgExit": 1,
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "",
+          "entryDateStr": "12/9/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDAL0926130.000_1796850774717",
@@ -12003,7 +12007,11 @@
     "t_MOD_1796850774715": {
       "tradeType": "Off Open Green",
       "notes": "deal confirmed"
+    },
+    "t_NVDA_1796850774716": {
+      "tradeType": "Off Open Green",
+      "notes": ""
     }
   },
-  "updated": "2026-12-09T21:13:07.075Z"
+  "updated": "2026-12-09T21:13:19.875Z"
 }
