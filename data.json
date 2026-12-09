@@ -9915,6 +9915,116 @@
         }
       ],
       "dateStr": "12/8/26"
+    },
+    "2026-12-09": {
+      "trades": [
+        {
+          "id": "t_MOD_1796850774715",
+          "symbol": "MOD",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796826161000,
+          "exitTime": 1796826754000,
+          "realizedPnl": 60.12500000000634,
+          "totalEntryQty": 1000,
+          "totalExitQty": 1000,
+          "avgEntry": 253.004,
+          "avgExit": 252.943875,
+          "status": "closed"
+        },
+        {
+          "id": "t_NVDA_1796850774716",
+          "symbol": "NVDA",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796826602000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5000,
+          "totalExitQty": 0,
+          "avgEntry": 130.407976,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_NVDAL0926130.000_1796850774717",
+          "symbol": "NVDAL0926130.000",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796848945000,
+          "exitTime": 1796849123000,
+          "realizedPnl": 16.500000000000004,
+          "totalEntryQty": 50,
+          "totalExitQty": 50,
+          "avgEntry": 1.53,
+          "avgExit": 1.86,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1796850774718",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796849362000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 13903,
+          "totalExitQty": 0,
+          "avgEntry": 9.782700661727684,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_NVDAL0926132.000_1796850774719",
+          "symbol": "NVDAL0926132.000",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796849703000,
+          "exitTime": 1796849912000,
+          "realizedPnl": 35.5,
+          "totalEntryQty": 75,
+          "totalExitQty": 75,
+          "avgEntry": 1.3833333333333333,
+          "avgExit": 1.8566666666666667,
+          "status": "closed"
+        },
+        {
+          "id": "t_AVGO_1796850774720",
+          "symbol": "AVGO",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796849968000,
+          "exitTime": 1796850002000,
+          "realizedPnl": -584.7700000000518,
+          "totalEntryQty": 20000,
+          "totalExitQty": 20000,
+          "avgEntry": 316.3407615,
+          "avgExit": 316.3699999999999,
+          "status": "closed"
+        },
+        {
+          "id": "t_NVDAL0926133.000_1796850774721",
+          "symbol": "NVDAL0926133.000",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796850330000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 80,
+          "totalExitQty": 0,
+          "avgEntry": 1.56,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/9/26"
     }
   },
   "annotations": {
@@ -11887,5 +11997,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-08T21:29:18.487Z"
+  "updated": "2026-12-09T21:12:54.719Z"
 }
