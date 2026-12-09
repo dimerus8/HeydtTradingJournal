@@ -10010,7 +10010,7 @@
           "symbol": "AVGO",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796849968000,
           "exitTime": 1796850002000,
           "realizedPnl": -584.7700000000518,
@@ -10018,7 +10018,11 @@
           "totalExitQty": 20000,
           "avgEntry": 316.3407615,
           "avgExit": 316.3699999999999,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "",
+          "entryDateStr": "12/9/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NVDAL0926133.000_1796850774721",
@@ -12019,7 +12023,11 @@
     "t_SMDS_1796850774718": {
       "tradeType": "Overnight",
       "notes": ""
+    },
+    "t_AVGO_1796850774720": {
+      "tradeType": "Imbal PM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-09T21:14:42.700Z"
+  "updated": "2026-12-09T21:14:48.525Z"
 }
