@@ -9952,7 +9952,7 @@
           "avgExit": 1,
           "status": "closed",
           "tradeType": "Off Open Green",
-          "notes": "",
+          "notes": "imbal came, didnt follow through",
           "entryDateStr": "12/9/26",
           "exitDateStr": ""
         },
@@ -12010,8 +12010,8 @@
     },
     "t_NVDA_1796850774716": {
       "tradeType": "Off Open Green",
-      "notes": ""
+      "notes": "imbal came, didnt follow through"
     }
   },
-  "updated": "2026-12-09T21:13:19.875Z"
+  "updated": "2026-12-09T21:13:30.763Z"
 }
