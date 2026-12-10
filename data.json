@@ -10064,21 +10064,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_NVDA_1796938261898",
-          "symbol": "NVDA",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1796913017000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 500,
-          "totalExitQty": 0,
-          "avgEntry": 131.16613,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_SMDS_1796938261896",
           "symbol": "SMDS",
           "direction": "LONG",
@@ -12102,5 +12087,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-10T21:31:17.957Z"
+  "updated": "2026-12-10T21:31:21.798Z"
 }
