@@ -10043,7 +10043,69 @@
       "trades": []
     },
     "2026-12-10": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_NVDA_1796938261897",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796912333000,
+          "exitTime": 1796913017000,
+          "realizedPnl": 2391.720000000004,
+          "totalEntryQty": 9500,
+          "totalExitQty": 9500,
+          "avgEntry": 131.0125263157896,
+          "avgExit": 130.7607663157895,
+          "status": "closed"
+        },
+        {
+          "id": "t_NVDA_1796938261898",
+          "symbol": "NVDA",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796913017000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 500,
+          "totalExitQty": 0,
+          "avgEntry": 131.16613,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SMDS_1796938261896",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796920609000,
+          "exitTime": 1796937057000,
+          "realizedPnl": -1893038.37,
+          "totalEntryQty": 425000,
+          "totalExitQty": 73000,
+          "avgEntry": 133.4121138117647,
+          "avgExit": 9.75,
+          "status": "open"
+        },
+        {
+          "id": "t_NQZ6_1796938261899",
+          "symbol": "NQZ6",
+          "direction": "LONG",
+          "isFutures": true,
+          "isManual": false,
+          "entryTime": 1796936082000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 10,
+          "totalExitQty": 0,
+          "avgEntry": 26045.875,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/10/26"
     }
   },
   "annotations": {
@@ -12032,5 +12094,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-10T21:30:51.174Z"
+  "updated": "2026-12-10T21:31:01.897Z"
 }
