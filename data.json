@@ -10108,7 +10108,7 @@
           "symbol": "SOXL",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796998982000,
           "exitTime": 1796999424000,
           "realizedPnl": 796.000000000018,
@@ -10116,7 +10116,11 @@
           "totalExitQty": 15000,
           "avgEntry": 31.486666666666668,
           "avgExit": 31.4336,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "",
+          "entryDateStr": "12/11/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_MU_1797024057592",
@@ -12239,7 +12243,11 @@
     "t_MU_1797024057592": {
       "tradeType": "Off Open Green",
       "notes": "3 day buy back trend"
+    },
+    "t_SOXL_1797024057591": {
+      "tradeType": "Off Open Green",
+      "notes": ""
     }
   },
-  "updated": "2026-12-11T21:21:32.757Z"
+  "updated": "2026-12-11T21:21:38.812Z"
 }
