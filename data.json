@@ -10184,7 +10184,7 @@
           "symbol": "SHOP",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797020401000,
           "exitTime": 1797022228000,
           "realizedPnl": 13589.626099999992,
@@ -10192,7 +10192,11 @@
           "totalExitQty": 5000,
           "avgEntry": 156.25500677999997,
           "avgExit": 158.97293200000007,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Russell Recon to Buy",
+          "notes": "",
+          "entryDateStr": "12/11/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ANT_1797024057596",
@@ -12248,7 +12252,11 @@
     "t_ANT_1797024057595": {
       "tradeType": "Russell Recon to Buy",
       "notes": ""
+    },
+    "t_SHOP_1797024057597": {
+      "tradeType": "Russell Recon to Buy",
+      "notes": ""
     }
   },
-  "updated": "2026-12-11T21:22:07.068Z"
+  "updated": "2026-12-11T21:22:15.260Z"
 }
