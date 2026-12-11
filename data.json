@@ -10170,10 +10170,10 @@
           "exitTime": null,
           "realizedPnl": 6693,
           "totalEntryQty": 5000,
-          "totalExitQty": 0,
+          "totalExitQty": 5000,
           "avgEntry": 120.43404732000002,
-          "avgExit": 0,
-          "status": "open",
+          "avgExit": 1,
+          "status": "closed",
           "tradeType": "Russell Recon to Buy",
           "notes": "",
           "entryDateStr": "12/11/26",
@@ -12250,5 +12250,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-11T21:22:02.261Z"
+  "updated": "2026-12-11T21:22:07.068Z"
 }
