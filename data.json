@@ -10161,21 +10161,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_SMDS_1797024057594",
-          "symbol": "SMDS",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797006928000,
-          "exitTime": 1797023505000,
-          "realizedPnl": -5156977.22,
-          "totalEntryQty": 625000,
-          "totalExitQty": 110000,
-          "avgEntry": 140.556763552,
-          "avgExit": 10.23,
-          "status": "open"
-        },
-        {
           "id": "t_ANT_1797024057595",
           "symbol": "ANT",
           "direction": "LONG",
@@ -12257,5 +12242,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-11T21:21:47.868Z"
+  "updated": "2026-12-11T21:21:50.205Z"
 }
