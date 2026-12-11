@@ -10123,7 +10123,7 @@
           "symbol": "MU",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1796999384000,
           "exitTime": 1796999413000,
           "realizedPnl": -11356.169999999955,
@@ -10131,7 +10131,11 @@
           "totalExitQty": 3000,
           "avgEntry": 728.5900033333332,
           "avgExit": 724.8046133333332,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "3 day buy back trend",
+          "entryDateStr": "12/11/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SMDS_1797024057593",
@@ -12231,7 +12235,11 @@
     "t_ANT_1797023968549": {
       "tradeType": "Russell Recon to Buy",
       "notes": ""
+    },
+    "t_MU_1797024057592": {
+      "tradeType": "Off Open Green",
+      "notes": "3 day buy back trend"
     }
   },
-  "updated": "2026-12-11T21:20:57.593Z"
+  "updated": "2026-12-11T21:21:32.757Z"
 }
