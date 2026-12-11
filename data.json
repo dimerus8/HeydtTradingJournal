@@ -675,9 +675,6 @@
       ],
       "dateStr": "5/19/26"
     },
-    "2026-05-20": {
-      "trades": []
-    },
     "2026-05-21": {
       "trades": [
         {
@@ -942,6 +939,30 @@
         }
       ],
       "dateStr": "5/22/26"
+    },
+    "2026-05-28": {
+      "trades": [
+        {
+          "id": "t_ALAB_1779980780491",
+          "symbol": "ALAB",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1779974787000,
+          "exitTime": null,
+          "realizedPnl": 5679.610000000008,
+          "totalEntryQty": 750,
+          "totalExitQty": 750,
+          "avgEntry": 326.4071866666667,
+          "avgExit": 333.9800000000001,
+          "status": "closed",
+          "tradeType": "Imbal AM",
+          "notes": "",
+          "entryDateStr": "5/28/26",
+          "exitDateStr": ""
+        }
+      ],
+      "dateStr": "5/28/26"
     },
     "2026-05-29": {
       "trades": [
@@ -1239,154 +1260,6 @@
       ],
       "dateStr": "5/29/2026"
     },
-    "2026-06-03": {
-      "trades": [
-        {
-          "id": "t_MRVL_1780496868326",
-          "symbol": "MRVL",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1780473737000,
-          "exitTime": null,
-          "realizedPnl": 34296,
-          "totalEntryQty": 11750,
-          "totalExitQty": 11750,
-          "avgEntry": 318.4921480851065,
-          "avgExit": 319.20021414634147,
-          "status": "closed",
-          "tradeType": "Cut O/N",
-          "notes": "12.30 AM, at 340.00",
-          "entryDateStr": "6/3/26",
-          "exitDateStr": ""
-        },
-        {
-          "id": "t_GOOGL_1780496868327",
-          "symbol": "GOOGL",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1780487292000,
-          "exitTime": null,
-          "realizedPnl": 2488.919999999999,
-          "totalEntryQty": 2500,
-          "totalExitQty": 2500,
-          "avgEntry": 357.254432,
-          "avgExit": 358.25,
-          "status": "closed",
-          "tradeType": "Secondary Offering",
-          "notes": "",
-          "entryDateStr": "6/3/26",
-          "exitDateStr": ""
-        },
-        {
-          "id": "man_AVGO_1780518191740",
-          "symbol": "AVGO",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": null,
-          "exitTime": null,
-          "realizedPnl": 5772.37499999999,
-          "totalEntryQty": 1875,
-          "totalExitQty": 1875,
-          "avgEntry": 482.3086,
-          "avgExit": 479.23,
-          "status": "closed",
-          "tradeType": "Imbal PM",
-          "notes": "EPS today",
-          "entryDateStr": "6/3/26",
-          "exitDateStr": ""
-        }
-      ],
-      "dateStr": "6/3/26"
-    },
-    "2026-06-04": {
-      "trades": [
-        {
-          "id": "t_AVGO_1780588656241",
-          "symbol": "AVGO",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1780578093000,
-          "exitTime": null,
-          "realizedPnl": 1312.0800000000038,
-          "totalEntryQty": 2500,
-          "totalExitQty": 2500,
-          "avgEntry": 411.0467320000001,
-          "avgExit": 410.52190000000013,
-          "status": "closed",
-          "tradeType": "Blowup",
-          "notes": "",
-          "entryDateStr": "6/4/26",
-          "exitDateStr": ""
-        },
-        {
-          "id": "t_PANW_1780588656242",
-          "symbol": "PANW",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1780579554000,
-          "exitTime": null,
-          "realizedPnl": -7537.095000000021,
-          "totalEntryQty": 2000,
-          "totalExitQty": 2000,
-          "avgEntry": 268.32883499999997,
-          "avgExit": 272.0973825,
-          "status": "closed",
-          "tradeType": "Off Open Red",
-          "notes": "",
-          "entryDateStr": "6/4/26",
-          "exitDateStr": ""
-        },
-        {
-          "id": "t_VSH_1780588656243",
-          "symbol": "VSH",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1780579779000,
-          "exitTime": null,
-          "realizedPnl": 24097.260000000024,
-          "totalEntryQty": 15000,
-          "totalExitQty": 15000,
-          "avgEntry": 59.506484,
-          "avgExit": 57.9,
-          "status": "closed",
-          "tradeType": "Imbal AM",
-          "notes": "looking down 20%, not paired at 9.28 either",
-          "entryDateStr": "6/4/26",
-          "exitDateStr": ""
-        }
-      ],
-      "dateStr": "6/4/26"
-    },
-    "2026-05-28": {
-      "trades": [
-        {
-          "id": "t_ALAB_1779980780491",
-          "symbol": "ALAB",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": true,
-          "entryTime": 1779974787000,
-          "exitTime": null,
-          "realizedPnl": 5679.610000000008,
-          "totalEntryQty": 750,
-          "totalExitQty": 750,
-          "avgEntry": 326.4071866666667,
-          "avgExit": 333.9800000000001,
-          "status": "closed",
-          "tradeType": "Imbal AM",
-          "notes": "",
-          "entryDateStr": "5/28/26",
-          "exitDateStr": ""
-        }
-      ],
-      "dateStr": "5/28/26"
-    },
     "2026-06-01": {
       "trades": [
         {
@@ -1548,6 +1421,133 @@
         }
       ],
       "dateStr": "6/2/26"
+    },
+    "2026-06-03": {
+      "trades": [
+        {
+          "id": "t_MRVL_1780496868326",
+          "symbol": "MRVL",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1780473737000,
+          "exitTime": null,
+          "realizedPnl": 34296,
+          "totalEntryQty": 11750,
+          "totalExitQty": 11750,
+          "avgEntry": 318.4921480851065,
+          "avgExit": 319.20021414634147,
+          "status": "closed",
+          "tradeType": "Cut O/N",
+          "notes": "12.30 AM, at 340.00",
+          "entryDateStr": "6/3/26",
+          "exitDateStr": ""
+        },
+        {
+          "id": "t_GOOGL_1780496868327",
+          "symbol": "GOOGL",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1780487292000,
+          "exitTime": null,
+          "realizedPnl": 2488.919999999999,
+          "totalEntryQty": 2500,
+          "totalExitQty": 2500,
+          "avgEntry": 357.254432,
+          "avgExit": 358.25,
+          "status": "closed",
+          "tradeType": "Secondary Offering",
+          "notes": "",
+          "entryDateStr": "6/3/26",
+          "exitDateStr": ""
+        },
+        {
+          "id": "man_AVGO_1780518191740",
+          "symbol": "AVGO",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": null,
+          "exitTime": null,
+          "realizedPnl": 5772.37499999999,
+          "totalEntryQty": 1875,
+          "totalExitQty": 1875,
+          "avgEntry": 482.3086,
+          "avgExit": 479.23,
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "EPS today",
+          "entryDateStr": "6/3/26",
+          "exitDateStr": ""
+        }
+      ],
+      "dateStr": "6/3/26"
+    },
+    "2026-05-20": {
+      "trades": []
+    },
+    "2026-06-04": {
+      "trades": [
+        {
+          "id": "t_AVGO_1780588656241",
+          "symbol": "AVGO",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1780578093000,
+          "exitTime": null,
+          "realizedPnl": 1312.0800000000038,
+          "totalEntryQty": 2500,
+          "totalExitQty": 2500,
+          "avgEntry": 411.0467320000001,
+          "avgExit": 410.52190000000013,
+          "status": "closed",
+          "tradeType": "Blowup",
+          "notes": "",
+          "entryDateStr": "6/4/26",
+          "exitDateStr": ""
+        },
+        {
+          "id": "t_PANW_1780588656242",
+          "symbol": "PANW",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1780579554000,
+          "exitTime": null,
+          "realizedPnl": -7537.095000000021,
+          "totalEntryQty": 2000,
+          "totalExitQty": 2000,
+          "avgEntry": 268.32883499999997,
+          "avgExit": 272.0973825,
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "6/4/26",
+          "exitDateStr": ""
+        },
+        {
+          "id": "t_VSH_1780588656243",
+          "symbol": "VSH",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": true,
+          "entryTime": 1780579779000,
+          "exitTime": null,
+          "realizedPnl": 24097.260000000024,
+          "totalEntryQty": 15000,
+          "totalExitQty": 15000,
+          "avgEntry": 59.506484,
+          "avgExit": 57.9,
+          "status": "closed",
+          "tradeType": "Imbal AM",
+          "notes": "looking down 20%, not paired at 9.28 either",
+          "entryDateStr": "6/4/26",
+          "exitDateStr": ""
+        }
+      ],
+      "dateStr": "6/4/26"
     },
     "2026-06-05": {
       "trades": [
@@ -10039,9 +10039,6 @@
       ],
       "dateStr": "12/9/26"
     },
-    "2026-11-22": {
-      "trades": []
-    },
     "2026-12-10": {
       "trades": [
         {
@@ -10105,6 +10102,116 @@
       "dateStr": "12/10/26"
     },
     "2026-12-11": {
+      "trades": [
+        {
+          "id": "t_SOXL_1797024057591",
+          "symbol": "SOXL",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796998982000,
+          "exitTime": 1796999424000,
+          "realizedPnl": 796.000000000018,
+          "totalEntryQty": 15000,
+          "totalExitQty": 15000,
+          "avgEntry": 31.486666666666668,
+          "avgExit": 31.4336,
+          "status": "closed"
+        },
+        {
+          "id": "t_MU_1797024057592",
+          "symbol": "MU",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1796999384000,
+          "exitTime": 1796999413000,
+          "realizedPnl": -11356.169999999955,
+          "totalEntryQty": 3000,
+          "totalExitQty": 3000,
+          "avgEntry": 728.5900033333332,
+          "avgExit": 724.8046133333332,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1797024057593",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797006899000,
+          "exitTime": 1797006918000,
+          "realizedPnl": 5052379.499999999,
+          "totalEntryQty": 35000,
+          "totalExitQty": 35000,
+          "avgEntry": 9.8063,
+          "avgExit": 154.16,
+          "status": "closed"
+        },
+        {
+          "id": "t_SMDS_1797024057594",
+          "symbol": "SMDS",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797006928000,
+          "exitTime": 1797023505000,
+          "realizedPnl": -5156977.22,
+          "totalEntryQty": 625000,
+          "totalExitQty": 110000,
+          "avgEntry": 140.556763552,
+          "avgExit": 10.23,
+          "status": "open"
+        },
+        {
+          "id": "t_ANT_1797024057595",
+          "symbol": "ANT",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797020376000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5000,
+          "totalExitQty": 0,
+          "avgEntry": 120.43404732000002,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SHOP_1797024057597",
+          "symbol": "SHOP",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797020401000,
+          "exitTime": 1797022228000,
+          "realizedPnl": 13589.626099999992,
+          "totalEntryQty": 5000,
+          "totalExitQty": 5000,
+          "avgEntry": 156.25500677999997,
+          "avgExit": 158.97293200000007,
+          "status": "closed"
+        },
+        {
+          "id": "t_ANT_1797024057596",
+          "symbol": "ANT",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797022200000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5000,
+          "totalExitQty": 0,
+          "avgEntry": 121.78548,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/11/26"
+    },
+    "2026-11-22": {
       "trades": []
     }
   },
@@ -10253,94 +10360,6 @@
       "tradeType": "Off Open Green",
       "notes": ""
     },
-    "man_NVDA_20260529": {
-      "tradeType": "Overnight",
-      "notes": ""
-    },
-    "man_MSFT_20260529": {
-      "tradeType": "Overnight",
-      "notes": ""
-    },
-    "man_AVGO_eq_20260529": {
-      "tradeType": "Overnight",
-      "notes": ""
-    },
-    "man_RY_20260529": {
-      "tradeType": "ARB",
-      "notes": "RY/RY.T arb"
-    },
-    "man_RY.T_20260529": {
-      "tradeType": "ARB",
-      "notes": "RY/RY.T arb - CAD"
-    },
-    "man_NVDA_1550_20260529": {
-      "tradeType": "MSCI Sell",
-      "notes": ""
-    },
-    "man_MSFT_1550_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": ""
-    },
-    "man_AVGO05_29C442.5_1530_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_285A_714_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": ""
-    },
-    "man_MSFT05_29C447.5_141_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_ASTS_919_20260529": {
-      "tradeType": "Imbal AM",
-      "notes": ""
-    },
-    "man_NVS_1127_20260529": {
-      "tradeType": "ARB",
-      "notes": ""
-    },
-    "man_RY.T_160_20260529": {
-      "tradeType": "ARB",
-      "notes": "RY/RY.T arb CAD"
-    },
-    "man_RY_160_20260529": {
-      "tradeType": "ARB",
-      "notes": "RY/RY.T arb"
-    },
-    "man_NOW_930_20260529": {
-      "tradeType": "Off Open Green",
-      "notes": ""
-    },
-    "man_GOOGL05_29C385_1524_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_META05_29C635_1539_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_PLTR05_29C157.5_141_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_QCOM05_29C260_1445_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_AAPL05_29C312.5_1440_20260529": {
-      "tradeType": "MSCI Buy",
-      "notes": "0dte call"
-    },
-    "man_AVGO_160_20260529": {
-      "tradeType": "Overnight",
-      "notes": ""
-    },
-    "man_DELL_836_20260529": {
-      "tradeType": "Earnings",
-      "notes": ""
-    },
     "t_ALAB_1779980780491": {
       "tradeType": "Imbal AM",
       "notes": ""
@@ -10393,6 +10412,94 @@
       "tradeType": "Off Open Green",
       "notes": ""
     },
+    "man_NVDA_20260529": {
+      "tradeType": "Overnight",
+      "notes": ""
+    },
+    "man_MSFT_20260529": {
+      "tradeType": "Overnight",
+      "notes": ""
+    },
+    "man_AVGO_eq_20260529": {
+      "tradeType": "Overnight",
+      "notes": ""
+    },
+    "man_RY_20260529": {
+      "tradeType": "ARB",
+      "notes": "RY/RY.T arb"
+    },
+    "man_RY.T_20260529": {
+      "tradeType": "ARB",
+      "notes": "RY/RY.T arb - CAD"
+    },
+    "man_NVDA_1550_20260529": {
+      "tradeType": "MSCI Sell",
+      "notes": ""
+    },
+    "man_MSFT_1550_20260529": {
+      "tradeType": "Overnight",
+      "notes": ""
+    },
+    "man_AVGO05_29C442.5_1530_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_285A_714_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": ""
+    },
+    "man_MSFT05_29C447.5_141_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_ASTS_919_20260529": {
+      "tradeType": "Off Open Red",
+      "notes": ""
+    },
+    "man_NVS_1127_20260529": {
+      "tradeType": "ARB",
+      "notes": ""
+    },
+    "man_RY.T_160_20260529": {
+      "tradeType": "ARB",
+      "notes": "RY/RY.T arb CAD"
+    },
+    "man_RY_160_20260529": {
+      "tradeType": "ARB",
+      "notes": "RY/RY.T arb"
+    },
+    "man_NOW_930_20260529": {
+      "tradeType": "Off Open Green",
+      "notes": ""
+    },
+    "man_GOOGL05_29C385_1524_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_META05_29C635_1539_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_PLTR05_29C157.5_141_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_QCOM05_29C260_1445_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_AAPL05_29C312.5_1440_20260529": {
+      "tradeType": "MSCI Buy",
+      "notes": "0dte call"
+    },
+    "man_AVGO_160_20260529": {
+      "tradeType": "Overnight",
+      "notes": ""
+    },
+    "man_DELL_836_20260529": {
+      "tradeType": "Imbal AM",
+      "notes": ""
+    },
     "t_SNDK_1780328486648": {
       "tradeType": "Off Open Green",
       "notes": ""
@@ -10422,7 +10529,7 @@
       "notes": ""
     },
     "t_MU_1780426544590": {
-      "tradeType": "Off Open Green",
+      "tradeType": "Imbal Buy",
       "notes": ""
     },
     "t_MRVL_1780496868326": {
@@ -10442,7 +10549,7 @@
       "notes": "looking down 20%, not paired at 9.28 either"
     },
     "t_PANW_1780588656242": {
-      "tradeType": "Imbal AM",
+      "tradeType": "Off Open Red",
       "notes": ""
     },
     "t_AVGO_1780588656241": {
@@ -10717,20 +10824,20 @@
       "tradeType": "Russell Recon",
       "notes": ""
     },
-    "man_TSLA_1782850983036": {
-      "tradeType": "Off Open Red",
-      "notes": ""
-    },
-    "man_SPCX_1782850983035": {
-      "tradeType": "Imbal AM",
+    "man_BLD_1782850983033": {
+      "tradeType": "Imbal PM",
       "notes": ""
     },
     "man_QXO_1782850983034": {
-      "tradeType": "Deal Closing",
+      "tradeType": "Imbal PM",
       "notes": ""
     },
-    "man_BLD_1782850983033": {
-      "tradeType": "Deal Closing",
+    "man_SPCX_1782850983035": {
+      "tradeType": "Imbal PM",
+      "notes": ""
+    },
+    "man_TSLA_1782850983036": {
+      "tradeType": "Off Open Red",
       "notes": ""
     },
     "t_NBIS_1782931222468": {
@@ -10754,11 +10861,11 @@
       "notes": ""
     },
     "t_MBGL_1783369356352": {
-      "tradeType": "Spin off",
+      "tradeType": "Imbal backend",
       "notes": ""
     },
     "t_MBGL_1783369356351": {
-      "tradeType": "Spin off",
+      "tradeType": "Imbal AM",
       "notes": ""
     },
     "t_MU_1783369356354": {
@@ -10774,7 +10881,7 @@
       "notes": ""
     },
     "t_MBGL_1783451861683": {
-      "tradeType": "Spin off",
+      "tradeType": "Off Open Green",
       "notes": ""
     },
     "t_MU_1783535322190": {
@@ -11014,7 +11121,7 @@
       "notes": "-12m for sale (ADV scanner)"
     },
     "man_PLTR_1785937976541": {
-      "tradeType": "Earnings",
+      "tradeType": "Off Open Green",
       "notes": ""
     },
     "man_SNDK_1785937976540": {
@@ -11022,11 +11129,11 @@
       "notes": "to buy and paired by 9.27"
     },
     "man_FN_1785937976539": {
-      "tradeType": "Imbal AM",
+      "tradeType": "Imbal PM",
       "notes": ""
     },
     "man_GWW_1785937976538": {
-      "tradeType": "Imbal AM",
+      "tradeType": "Imbal PM",
       "notes": ""
     },
     "t_SPCX_1785960885252": {
@@ -11102,7 +11209,7 @@
       "notes": ""
     },
     "t_LITE_1786479012639": {
-      "tradeType": "Follow Through",
+      "tradeType": "Off Open Green",
       "notes": "stat trade"
     },
     "t_INTC_1786479012638": {
@@ -11226,7 +11333,7 @@
       "notes": ""
     },
     "t_SNDK_1787689182339": {
-      "tradeType": "Follow Through",
+      "tradeType": "Imbal AM",
       "notes": ""
     },
     "t_MSTR_1787689182337": {
@@ -12104,7 +12211,27 @@
     "t_NQZ6_1796938261899": {
       "tradeType": "Imbal PM",
       "notes": "ndx sale flip."
+    },
+    "t_SMDS_1797023968547": {
+      "tradeType": "ARB",
+      "notes": ""
+    },
+    "t_MU_1797023968546": {
+      "tradeType": "Off Open Green",
+      "notes": "3 day buy back trend"
+    },
+    "t_SOXL_1797023968545": {
+      "tradeType": "Off Open Green",
+      "notes": ""
+    },
+    "t_SHOP_1797023968551": {
+      "tradeType": "Russell Recon to Buy",
+      "notes": ""
+    },
+    "t_ANT_1797023968549": {
+      "tradeType": "Russell Recon to Buy",
+      "notes": ""
     }
   },
-  "updated": "2026-12-11T15:57:22.474Z"
+  "updated": "2026-12-11T21:20:57.593Z"
 }
