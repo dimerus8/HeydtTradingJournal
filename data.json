@@ -10205,7 +10205,39 @@
       "trades": []
     },
     "2026-12-14": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_ANT_1797283025498",
+          "symbol": "ANT",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797258304000,
+          "exitTime": 1797258674000,
+          "realizedPnl": -3846.0849999999864,
+          "totalEntryQty": 8500,
+          "totalExitQty": 8500,
+          "avgEntry": 117.60195647058825,
+          "avgExit": 118.05443705882347,
+          "status": "closed"
+        },
+        {
+          "id": "t_NQZ6_1797283025499",
+          "symbol": "NQZ6",
+          "direction": "LONG",
+          "isFutures": true,
+          "isManual": false,
+          "entryTime": 1797281391000,
+          "exitTime": 1797281404000,
+          "realizedPnl": 123,
+          "totalEntryQty": 10,
+          "totalExitQty": 10,
+          "avgEntry": 26116.425,
+          "avgExit": 26128.725,
+          "status": "closed"
+        }
+      ],
+      "dateStr": "12/14/26"
     }
   },
   "annotations": {
@@ -12246,5 +12278,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-11T21:22:21.780Z"
+  "updated": "2026-12-14T21:17:05.502Z"
 }
