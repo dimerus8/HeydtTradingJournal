@@ -10230,15 +10230,19 @@
           "symbol": "NQZ6",
           "direction": "LONG",
           "isFutures": true,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797281391000,
           "exitTime": 1797281404000,
-          "realizedPnl": 123,
+          "realizedPnl": 2460,
           "totalEntryQty": 10,
           "totalExitQty": 10,
           "avgEntry": 26116.425,
           "avgExit": 26128.725,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "buy imbal creeped up. naz paired at 55 and got smoked",
+          "entryDateStr": "12/14/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/14/26"
@@ -12284,7 +12288,11 @@
     "t_ANT_1797283025498": {
       "tradeType": "Off Open Red",
       "notes": "day before unlock trend"
+    },
+    "t_NQZ6_1797283025499": {
+      "tradeType": "Imbal PM",
+      "notes": "buy imbal creeped up. naz paired at 55 and got smoked"
     }
   },
-  "updated": "2026-12-14T21:17:15.360Z"
+  "updated": "2026-12-14T21:17:48.280Z"
 }
