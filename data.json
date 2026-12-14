@@ -10211,7 +10211,7 @@
           "symbol": "ANT",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797258304000,
           "exitTime": 1797258674000,
           "realizedPnl": -3846.0849999999864,
@@ -10219,7 +10219,11 @@
           "totalExitQty": 8500,
           "avgEntry": 117.60195647058825,
           "avgExit": 118.05443705882347,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "day before unlock trend",
+          "entryDateStr": "12/14/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NQZ6_1797283025499",
@@ -12276,7 +12280,11 @@
     "t_SHOP_1797024057597": {
       "tradeType": "Russell Recon to Buy",
       "notes": ""
+    },
+    "t_ANT_1797283025498": {
+      "tradeType": "Off Open Red",
+      "notes": "day before unlock trend"
     }
   },
-  "updated": "2026-12-14T21:17:05.502Z"
+  "updated": "2026-12-14T21:17:15.360Z"
 }
