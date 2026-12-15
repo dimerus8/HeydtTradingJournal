@@ -10248,7 +10248,39 @@
       "dateStr": "12/14/26"
     },
     "2026-12-15": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_TSLA_1797369287049",
+          "symbol": "TSLA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797344958000,
+          "exitTime": 1797345012000,
+          "realizedPnl": -1356.3899999999758,
+          "totalEntryQty": 2000,
+          "totalExitQty": 2000,
+          "avgEntry": 375.8,
+          "avgExit": 376.4781949999999,
+          "status": "closed"
+        },
+        {
+          "id": "t_NQH7_1797369287048",
+          "symbol": "NQH7",
+          "direction": "LONG",
+          "isFutures": true,
+          "isManual": false,
+          "entryTime": 1797345001000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 15,
+          "totalExitQty": 0,
+          "avgEntry": 26505.583333333332,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/15/26"
     }
   },
   "annotations": {
@@ -12297,5 +12329,5 @@
       "notes": "buy imbal creeped up. naz paired at 55 and got smoked"
     }
   },
-  "updated": "2026-12-14T21:17:55.993Z"
+  "updated": "2026-12-15T21:14:47.050Z"
 }
