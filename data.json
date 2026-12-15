@@ -10254,7 +10254,7 @@
           "symbol": "TSLA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797344958000,
           "exitTime": 1797345012000,
           "realizedPnl": -1356.3899999999758,
@@ -10262,7 +10262,11 @@
           "totalExitQty": 2000,
           "avgEntry": 375.8,
           "avgExit": 376.4781949999999,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "",
+          "entryDateStr": "12/15/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NQH7_1797369287048",
@@ -12327,7 +12331,11 @@
     "t_NQZ6_1797283025499": {
       "tradeType": "Imbal PM",
       "notes": "buy imbal creeped up. naz paired at 55 and got smoked"
+    },
+    "t_TSLA_1797369287049": {
+      "tradeType": "Off Open Green",
+      "notes": ""
     }
   },
-  "updated": "2026-12-15T21:14:47.050Z"
+  "updated": "2026-12-15T21:15:31.064Z"
 }
