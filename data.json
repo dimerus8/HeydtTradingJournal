@@ -10273,15 +10273,19 @@
           "symbol": "NQH7",
           "direction": "LONG",
           "isFutures": true,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797345001000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": -11915,
           "totalEntryQty": 15,
-          "totalExitQty": 0,
+          "totalExitQty": 15,
           "avgEntry": 26505.583333333332,
-          "avgExit": 0,
-          "status": "open"
+          "avgExit": 1,
+          "status": "closed",
+          "tradeType": "Imbal AM",
+          "notes": "",
+          "entryDateStr": "12/15/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/15/26"
@@ -12335,7 +12339,11 @@
     "t_TSLA_1797369287049": {
       "tradeType": "Off Open Green",
       "notes": ""
+    },
+    "t_NQH7_1797369287048": {
+      "tradeType": "Imbal AM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-15T21:15:31.064Z"
+  "updated": "2026-12-15T21:16:43.016Z"
 }
