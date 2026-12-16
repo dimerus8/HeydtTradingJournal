@@ -10291,7 +10291,54 @@
       "dateStr": "12/15/26"
     },
     "2026-12-16": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_NVDA_1797455968957",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797429870000,
+          "exitTime": 1797431426000,
+          "realizedPnl": 1422.799999999963,
+          "totalEntryQty": 10000,
+          "totalExitQty": 10000,
+          "avgEntry": 121.7207,
+          "avgExit": 121.57842000000002,
+          "status": "closed"
+        },
+        {
+          "id": "t_MELI_1797455968958",
+          "symbol": "MELI",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797431392000,
+          "exitTime": 1797431401000,
+          "realizedPnl": 82.06999999998607,
+          "totalEntryQty": 500,
+          "totalExitQty": 500,
+          "avgEntry": 1360.1641399999999,
+          "avgExit": 1360,
+          "status": "closed"
+        },
+        {
+          "id": "t_MELI_1797455968959",
+          "symbol": "MELI",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797431401000,
+          "exitTime": 1797431410000,
+          "realizedPnl": 6476.500000000028,
+          "totalEntryQty": 500,
+          "totalExitQty": 500,
+          "avgEntry": 1360,
+          "avgExit": 1372.9529999999997,
+          "status": "closed"
+        }
+      ],
+      "dateStr": "12/16/26"
     }
   },
   "annotations": {
@@ -12348,5 +12395,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-15T21:16:48.665Z"
+  "updated": "2026-12-16T21:19:28.959Z"
 }
