@@ -10379,17 +10379,21 @@
         {
           "id": "t_NQH7_1797542476391",
           "symbol": "NQH7",
-          "direction": "LONG",
+          "direction": "SHORT",
           "isFutures": true,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797540601000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": 8652,
           "totalEntryQty": 10,
-          "totalExitQty": 0,
+          "totalExitQty": 10,
           "avgEntry": 27577.45,
-          "avgExit": 0,
-          "status": "open"
+          "avgExit": 1,
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "",
+          "entryDateStr": "12/17/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/17/26"
@@ -12451,7 +12455,11 @@
     "t_MRNA_1797542476389": {
       "tradeType": "Off Open Green",
       "notes": "cancer drug, cut before imbals"
+    },
+    "t_NQH7_1797542476391": {
+      "tradeType": "Imbal PM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-17T21:21:27.591Z"
+  "updated": "2026-12-17T21:21:45.902Z"
 }
