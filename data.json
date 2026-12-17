@@ -10347,7 +10347,7 @@
           "symbol": "MRNA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797516310000,
           "exitTime": 1797517526000,
           "realizedPnl": 5874.409999999988,
@@ -10355,7 +10355,11 @@
           "totalExitQty": 2000,
           "avgEntry": 269.504765,
           "avgExit": 266.56756,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Green",
+          "notes": "cancer drug, cut before imbals",
+          "entryDateStr": "12/17/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_NDXPX172627300.0_1797542476390",
@@ -12443,7 +12447,11 @@
     "t_NQH7_1797369287048": {
       "tradeType": "Imbal AM",
       "notes": ""
+    },
+    "t_MRNA_1797542476389": {
+      "tradeType": "Off Open Green",
+      "notes": "cancer drug, cut before imbals"
     }
   },
-  "updated": "2026-12-17T21:21:16.392Z"
+  "updated": "2026-12-17T21:21:27.591Z"
 }
