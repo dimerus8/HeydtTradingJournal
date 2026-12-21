@@ -10491,21 +10491,6 @@
           "notes": "55 random buy",
           "entryDateStr": "12/21/26",
           "exitDateStr": ""
-        },
-        {
-          "id": "t_ANT_1797887306847",
-          "symbol": "ANT",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797886801000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 10000,
-          "totalExitQty": 0,
-          "avgEntry": 148.5,
-          "avgExit": 0,
-          "status": "open"
         }
       ],
       "dateStr": "12/21/26"
@@ -12591,5 +12576,5 @@
       "notes": "55 random buy"
     }
   },
-  "updated": "2026-12-21T21:08:49.388Z"
+  "updated": "2026-12-21T21:08:53.389Z"
 }
