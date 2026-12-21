@@ -10478,15 +10478,19 @@
           "symbol": "ANT",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797886508000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": 8450,
           "totalEntryQty": 10000,
-          "totalExitQty": 0,
+          "totalExitQty": 10000,
           "avgEntry": 148.001854,
-          "avgExit": 0,
-          "status": "open"
+          "avgExit": 1,
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "55 random buy",
+          "entryDateStr": "12/21/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ANT_1797887306847",
@@ -12581,7 +12585,11 @@
     "man_ASML_1797869784660": {
       "tradeType": "SP Rebalance",
       "notes": ""
+    },
+    "t_ANT_1797887306846": {
+      "tradeType": "Imbal PM",
+      "notes": "55 random buy"
     }
   },
-  "updated": "2026-12-21T21:08:26.846Z"
+  "updated": "2026-12-21T21:08:49.388Z"
 }
