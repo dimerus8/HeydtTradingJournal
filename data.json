@@ -10430,7 +10430,7 @@
           "avgEntry": 0,
           "avgExit": 0,
           "status": "closed",
-          "tradeType": "",
+          "tradeType": "SP Rebalance",
           "notes": "",
           "entryDateStr": "12/18/26",
           "exitDateStr": "12/18/26"
@@ -12527,7 +12527,11 @@
     "man_ANT_1797869784659": {
       "tradeType": "NDX 100 Add",
       "notes": ""
+    },
+    "man_ASML_1797869784660": {
+      "tradeType": "SP Rebalance",
+      "notes": ""
     }
   },
-  "updated": "2026-12-21T16:17:08.256Z"
+  "updated": "2026-12-21T16:17:18.200Z"
 }
