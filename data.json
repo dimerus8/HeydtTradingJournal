@@ -10457,7 +10457,54 @@
       ]
     },
     "2026-12-21": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_CRWD_1797887306845",
+          "symbol": "CRWD",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797857363000,
+          "exitTime": 1797863115000,
+          "realizedPnl": 3468.530000000016,
+          "totalEntryQty": 2216,
+          "totalExitQty": 2216,
+          "avgEntry": 259.158285198556,
+          "avgExit": 257.5930640794224,
+          "status": "closed"
+        },
+        {
+          "id": "t_ANT_1797887306846",
+          "symbol": "ANT",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797886508000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 10000,
+          "totalExitQty": 0,
+          "avgEntry": 148.001854,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_ANT_1797887306847",
+          "symbol": "ANT",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797886801000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 10000,
+          "totalExitQty": 0,
+          "avgEntry": 148.5,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/21/26"
     },
     "2026-11-22": {
       "trades": []
@@ -12536,5 +12583,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-21T18:30:39.750Z"
+  "updated": "2026-12-21T21:08:26.846Z"
 }
