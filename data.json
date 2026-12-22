@@ -10577,21 +10577,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_SOXL_1797974515090",
-          "symbol": "SOXL",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797949834000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 5000,
-          "totalExitQty": 0,
-          "avgEntry": 36.914010999999995,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_NVDA_1797974515085",
           "symbol": "NVDA",
           "direction": "LONG",
@@ -12775,5 +12760,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:19.088Z"
+  "updated": "2026-12-22T21:22:22.097Z"
 }
