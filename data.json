@@ -10524,7 +10524,7 @@
           "symbol": "ANT",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797949436000,
           "exitTime": 1797949883000,
           "realizedPnl": 4192.164700000024,
@@ -10532,7 +10532,11 @@
           "totalExitQty": 5000,
           "avgEntry": 144.222232,
           "avgExit": 143.38379905999997,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/22/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_MU_1797974515088",
@@ -12749,7 +12753,11 @@
     "t_NVDA_1797974515084": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_ANT_1797974515087": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:02.360Z"
+  "updated": "2026-12-22T21:22:06.368Z"
 }
