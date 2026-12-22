@@ -10505,7 +10505,7 @@
           "symbol": "NVDA",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797949431000,
           "exitTime": 1797949900000,
           "realizedPnl": 1567.1284000000019,
@@ -10513,7 +10513,11 @@
           "totalExitQty": 3859,
           "avgEntry": 134.63311220523454,
           "avgExit": 134.22701518528118,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/22/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_ANT_1797974515087",
@@ -12741,7 +12745,11 @@
     "t_ANT_1797887306846": {
       "tradeType": "Imbal PM",
       "notes": "55 random buy"
+    },
+    "t_NVDA_1797974515084": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-22T21:21:55.086Z"
+  "updated": "2026-12-22T21:22:02.360Z"
 }
