@@ -10577,21 +10577,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_NVDA_1797974515085",
-          "symbol": "NVDA",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797949900000,
-          "exitTime": 1797949911000,
-          "realizedPnl": -70.40800000001946,
-          "totalEntryQty": 4645,
-          "totalExitQty": 2504,
-          "avgEntry": 134.16564004305704,
-          "avgExit": 134.14915335463257,
-          "status": "open"
-        },
-        {
           "id": "t_NVDA_1797974515086",
           "symbol": "NVDA",
           "direction": "SHORT",
@@ -12760,5 +12745,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:22.097Z"
+  "updated": "2026-12-22T21:22:24.681Z"
 }
