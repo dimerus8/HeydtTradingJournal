@@ -10581,15 +10581,19 @@
           "symbol": "SHOP",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797972539000,
           "exitTime": null,
-          "realizedPnl": 0,
+          "realizedPnl": 1532,
           "totalEntryQty": 2000,
           "totalExitQty": 0,
           "avgEntry": 175.0549775,
           "avgExit": 0,
-          "status": "open"
+          "status": "open",
+          "tradeType": "Imbal PM",
+          "notes": "costanza",
+          "entryDateStr": "12/22/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SHOP_1797974515092",
@@ -12713,7 +12717,11 @@
     "t_SOXL_1797974515089": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_SHOP_1797974515091": {
+      "tradeType": "Imbal PM",
+      "notes": "costanza"
     }
   },
-  "updated": "2026-12-22T21:25:40.074Z"
+  "updated": "2026-12-22T21:25:51.313Z"
 }
