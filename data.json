@@ -10565,7 +10565,7 @@
           "isManual": true,
           "entryTime": 1797949553000,
           "exitTime": 1797949834000,
-          "realizedPnl": 3052.5300000000025,
+          "realizedPnl": 7682,
           "totalEntryQty": 5000,
           "totalExitQty": 5000,
           "avgEntry": 38.001163999999996,
@@ -12730,5 +12730,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:31.649Z"
+  "updated": "2026-12-22T21:24:30.033Z"
 }
