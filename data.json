@@ -10543,7 +10543,7 @@
           "symbol": "MU",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1797949459000,
           "exitTime": 1797949888000,
           "realizedPnl": 7220.639999999992,
@@ -10551,7 +10551,11 @@
           "totalExitQty": 1000,
           "avgEntry": 760.3649499999998,
           "avgExit": 753.1443100000002,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/22/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_SOXL_1797974515089",
@@ -12757,7 +12761,11 @@
     "t_ANT_1797974515087": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_MU_1797974515088": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:06.368Z"
+  "updated": "2026-12-22T21:22:12.536Z"
 }
