@@ -10635,21 +10635,6 @@
           "avgEntry": 12.732055666666666,
           "avgExit": 12.59,
           "status": "closed"
-        },
-        {
-          "id": "t_BSM_1797974515094",
-          "symbol": "BSM",
-          "direction": "LONG",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797973207000,
-          "exitTime": 1797974283000,
-          "realizedPnl": 78.12999999999828,
-          "totalEntryQty": 25000,
-          "totalExitQty": 25000,
-          "avgEntry": 12.59,
-          "avgExit": 12.593125199999998,
-          "status": "closed"
         }
       ],
       "dateStr": "12/22/26"
@@ -12745,5 +12730,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-22T21:22:24.681Z"
+  "updated": "2026-12-22T21:22:31.649Z"
 }
