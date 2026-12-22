@@ -10499,7 +10499,174 @@
       "trades": []
     },
     "2026-12-22": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_NVDA_1797974515084",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949431000,
+          "exitTime": 1797949900000,
+          "realizedPnl": 1567.1284000000019,
+          "totalEntryQty": 3859,
+          "totalExitQty": 3859,
+          "avgEntry": 134.63311220523454,
+          "avgExit": 134.22701518528118,
+          "status": "closed"
+        },
+        {
+          "id": "t_ANT_1797974515087",
+          "symbol": "ANT",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949436000,
+          "exitTime": 1797949883000,
+          "realizedPnl": 4192.164700000024,
+          "totalEntryQty": 5000,
+          "totalExitQty": 5000,
+          "avgEntry": 144.222232,
+          "avgExit": 143.38379905999997,
+          "status": "closed"
+        },
+        {
+          "id": "t_MU_1797974515088",
+          "symbol": "MU",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949459000,
+          "exitTime": 1797949888000,
+          "realizedPnl": 7220.639999999992,
+          "totalEntryQty": 1000,
+          "totalExitQty": 1000,
+          "avgEntry": 760.3649499999998,
+          "avgExit": 753.1443100000002,
+          "status": "closed"
+        },
+        {
+          "id": "t_SOXL_1797974515089",
+          "symbol": "SOXL",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949553000,
+          "exitTime": 1797949834000,
+          "realizedPnl": 3052.5300000000025,
+          "totalEntryQty": 5000,
+          "totalExitQty": 5000,
+          "avgEntry": 38.001163999999996,
+          "avgExit": 37.390658,
+          "status": "closed"
+        },
+        {
+          "id": "t_SOXL_1797974515090",
+          "symbol": "SOXL",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949834000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 5000,
+          "totalExitQty": 0,
+          "avgEntry": 36.914010999999995,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_NVDA_1797974515085",
+          "symbol": "NVDA",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949900000,
+          "exitTime": 1797949911000,
+          "realizedPnl": -70.40800000001946,
+          "totalEntryQty": 4645,
+          "totalExitQty": 2504,
+          "avgEntry": 134.16564004305704,
+          "avgExit": 134.14915335463257,
+          "status": "open"
+        },
+        {
+          "id": "t_NVDA_1797974515086",
+          "symbol": "NVDA",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797949911000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 1000,
+          "totalExitQty": 0,
+          "avgEntry": 134.08607999999998,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SHOP_1797974515091",
+          "symbol": "SHOP",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797972539000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 2000,
+          "totalExitQty": 0,
+          "avgEntry": 175.0549775,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_SHOP_1797974515092",
+          "symbol": "SHOP",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797972600000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 2000,
+          "totalExitQty": 0,
+          "avgEntry": 175.84,
+          "avgExit": 0,
+          "status": "open"
+        },
+        {
+          "id": "t_BSM_1797974515093",
+          "symbol": "BSM",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797973104000,
+          "exitTime": 1797973207000,
+          "realizedPnl": 2130.8350000000005,
+          "totalEntryQty": 15000,
+          "totalExitQty": 15000,
+          "avgEntry": 12.732055666666666,
+          "avgExit": 12.59,
+          "status": "closed"
+        },
+        {
+          "id": "t_BSM_1797974515094",
+          "symbol": "BSM",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1797973207000,
+          "exitTime": 1797974283000,
+          "realizedPnl": 78.12999999999828,
+          "totalEntryQty": 25000,
+          "totalExitQty": 25000,
+          "avgEntry": 12.59,
+          "avgExit": 12.593125199999998,
+          "status": "closed"
+        }
+      ],
+      "dateStr": "12/22/26"
     }
   },
   "annotations": {
@@ -12576,5 +12743,5 @@
       "notes": "55 random buy"
     }
   },
-  "updated": "2026-12-21T21:10:30.528Z"
+  "updated": "2026-12-22T21:21:55.086Z"
 }
