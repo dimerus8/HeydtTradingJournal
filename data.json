@@ -10577,21 +10577,6 @@
           "exitDateStr": ""
         },
         {
-          "id": "t_NVDA_1797974515086",
-          "symbol": "NVDA",
-          "direction": "SHORT",
-          "isFutures": false,
-          "isManual": false,
-          "entryTime": 1797949911000,
-          "exitTime": null,
-          "realizedPnl": 0,
-          "totalEntryQty": 1000,
-          "totalExitQty": 0,
-          "avgEntry": 134.08607999999998,
-          "avgExit": 0,
-          "status": "open"
-        },
-        {
           "id": "t_SHOP_1797974515091",
           "symbol": "SHOP",
           "direction": "LONG",
@@ -12730,5 +12715,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-22T21:24:30.033Z"
+  "updated": "2026-12-22T21:25:40.074Z"
 }
