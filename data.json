@@ -10620,7 +10620,24 @@
       "trades": []
     },
     "2026-12-28": {
-      "trades": []
+      "trades": [
+        {
+          "id": "t_MU_1798492115979",
+          "symbol": "MU",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1798467823000,
+          "exitTime": 1798468237000,
+          "realizedPnl": -5206.609999999982,
+          "totalEntryQty": 2000,
+          "totalExitQty": 2000,
+          "avgEntry": 726.0868399999999,
+          "avgExit": 728.6901449999999,
+          "status": "closed"
+        }
+      ],
+      "dateStr": "12/28/26"
     }
   },
   "annotations": {
@@ -10841,7 +10858,7 @@
       "notes": "RY/RY.T arb - CAD"
     },
     "man_NVDA_1550_20260529": {
-      "tradeType": "MSCI Sell",
+      "tradeType": "Overnight",
       "notes": ""
     },
     "man_MSFT_1550_20260529": {
@@ -12181,7 +12198,7 @@
       "notes": "post eps"
     },
     "t_SPCX_1792685048086": {
-      "tradeType": "Unlock",
+      "tradeType": "",
       "notes": "unlock day"
     },
     "t_ROXO34_1793043717851": {
@@ -12717,5 +12734,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-28T13:39:04.177Z"
+  "updated": "2026-12-28T21:08:35.983Z"
 }
