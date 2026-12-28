@@ -10626,7 +10626,7 @@
           "symbol": "MU",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1798467823000,
           "exitTime": 1798468237000,
           "realizedPnl": -5206.609999999982,
@@ -10634,7 +10634,11 @@
           "totalExitQty": 2000,
           "avgEntry": 726.0868399999999,
           "avgExit": 728.6901449999999,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Off Open Red",
+          "notes": "",
+          "entryDateStr": "12/28/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/28/26"
@@ -12732,7 +12736,11 @@
     "t_SHOP_1797974515092": {
       "tradeType": "Imbal PM",
       "notes": ""
+    },
+    "t_MU_1798492115979": {
+      "tradeType": "Off Open Red",
+      "notes": ""
     }
   },
-  "updated": "2026-12-28T21:08:35.983Z"
+  "updated": "2026-12-28T21:08:42.205Z"
 }
