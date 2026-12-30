@@ -10653,7 +10653,7 @@
           "symbol": "CRML",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1798664142000,
           "exitTime": 1798664401000,
           "realizedPnl": 13.000000000000876,
@@ -10661,7 +10661,11 @@
           "totalExitQty": 20600,
           "avgEntry": 3.6312621359223303,
           "avgExit": 3.630631067961165,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Imbal PM",
+          "notes": "",
+          "entryDateStr": "12/30/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/30/26"
@@ -12763,7 +12767,11 @@
     "t_MU_1798492115979": {
       "tradeType": "Off Open Red",
       "notes": ""
+    },
+    "t_CRML_1798666788425": {
+      "tradeType": "Imbal PM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-30T21:39:48.425Z"
+  "updated": "2026-12-30T21:40:12.384Z"
 }
