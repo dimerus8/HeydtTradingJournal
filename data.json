@@ -10693,7 +10693,7 @@
           "symbol": "AXMVV",
           "direction": "LONG",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1798751206000,
           "exitTime": null,
           "realizedPnl": 0,
@@ -10701,7 +10701,11 @@
           "totalExitQty": 0,
           "avgEntry": 56.1725,
           "avgExit": 0,
-          "status": "open"
+          "status": "open",
+          "tradeType": "Other",
+          "notes": "Spinoff",
+          "entryDateStr": "12/31/26",
+          "exitDateStr": ""
         }
       ],
       "dateStr": "12/31/26"
@@ -12814,7 +12818,11 @@
     "t_MU_1798753097529": {
       "tradeType": "Imbal AM",
       "notes": ""
+    },
+    "t_AXMVV_1798753097530": {
+      "tradeType": "Other",
+      "notes": "Spinoff"
     }
   },
-  "updated": "2026-12-31T21:38:31.761Z"
+  "updated": "2026-12-31T21:38:47.912Z"
 }
