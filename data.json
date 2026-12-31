@@ -10674,7 +10674,7 @@
           "symbol": "MU",
           "direction": "SHORT",
           "isFutures": false,
-          "isManual": false,
+          "isManual": true,
           "entryTime": 1798726142000,
           "exitTime": 1798727297000,
           "realizedPnl": 665.3549999999715,
@@ -10682,7 +10682,11 @@
           "totalExitQty": 1000,
           "avgEntry": 685.6837299999997,
           "avgExit": 685.0183749999995,
-          "status": "closed"
+          "status": "closed",
+          "tradeType": "Imbal AM",
+          "notes": "",
+          "entryDateStr": "12/31/26",
+          "exitDateStr": ""
         },
         {
           "id": "t_AXMVV_1798753097530",
@@ -12806,7 +12810,11 @@
     "t_CRML_1798666788425": {
       "tradeType": "Imbal PM",
       "notes": ""
+    },
+    "t_MU_1798753097529": {
+      "tradeType": "Imbal AM",
+      "notes": ""
     }
   },
-  "updated": "2026-12-31T21:38:17.530Z"
+  "updated": "2026-12-31T21:38:31.761Z"
 }
