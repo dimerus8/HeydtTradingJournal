@@ -10616,9 +10616,6 @@
     "2026-12-24": {
       "trades": []
     },
-    "2026-11-22": {
-      "trades": []
-    },
     "2026-12-28": {
       "trades": [
         {
@@ -10671,6 +10668,41 @@
       "dateStr": "12/30/26"
     },
     "2026-12-31": {
+      "trades": [
+        {
+          "id": "t_MU_1798753097529",
+          "symbol": "MU",
+          "direction": "SHORT",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1798726142000,
+          "exitTime": 1798727297000,
+          "realizedPnl": 665.3549999999715,
+          "totalEntryQty": 1000,
+          "totalExitQty": 1000,
+          "avgEntry": 685.6837299999997,
+          "avgExit": 685.0183749999995,
+          "status": "closed"
+        },
+        {
+          "id": "t_AXMVV_1798753097530",
+          "symbol": "AXMVV",
+          "direction": "LONG",
+          "isFutures": false,
+          "isManual": false,
+          "entryTime": 1798751206000,
+          "exitTime": null,
+          "realizedPnl": 0,
+          "totalEntryQty": 2000,
+          "totalExitQty": 0,
+          "avgEntry": 56.1725,
+          "avgExit": 0,
+          "status": "open"
+        }
+      ],
+      "dateStr": "12/31/26"
+    },
+    "2026-11-22": {
       "trades": []
     }
   },
@@ -12776,5 +12808,5 @@
       "notes": ""
     }
   },
-  "updated": "2026-12-30T21:40:24.234Z"
+  "updated": "2026-12-31T21:38:17.530Z"
 }
